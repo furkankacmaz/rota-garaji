@@ -1,0 +1,12 @@
+{
+  "name": "Rota Garaji",
+  "short_name": "Rota Garaji",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B0F14",
+  "theme_color": "#0B0F14",
+  "description": "Sehir rotalarini yaris oyunu hissiyle sec.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": []
+}
